@@ -87,7 +87,7 @@
 
 - `data/` 與 `assets/osm/` 內的地圖資料衍生自 [OpenStreetMap](https://www.openstreetmap.org/copyright)，© OpenStreetMap contributors，依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 授權提供。
 - 地形：[Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen／AWS Open Data）；SRTM、GMTED2010 高程資料由 U.S. Geological Survey 提供，ETOPO1 由 U.S. NOAA 提供。
-- 街道外觀參考：看過 [Mapillary](https://www.mapillary.com/) 上 28 處平鎮街頭照片（拍攝於 2018–2026 年，[CC BY-SA](https://www.mapillary.com/terms)）後，自行歸納出屋頂、招牌、圍牆、路邊停車等特徵。專案內不含任何照片。
+- 街道外觀參考：看過 [Mapillary](https://www.mapillary.com/) 上 85 處平鎮與中壢交界一帶的街頭照片（拍攝於 2018–2026 年，[CC BY-SA](https://www.mapillary.com/terms)）後，自行歸納出屋頂、招牌、圍牆、大樓陽台、側牆、鐵捲門、路邊停車等特徵。專案內不含任何照片。
 - 人物與動作：[Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)，MIT 授權，見 `ROCKETBOX-LICENSE.txt`。
 - 建材、路面、道具、家具、樹木、天空：[Poly Haven](https://polyhaven.com)，CC0。
 - three.js：MIT 授權，見 `THREE-LICENSE.txt`。
