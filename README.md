@@ -70,6 +70,25 @@
 - 煙火：晚上最好看，附近路人會停下來看。
 - 搞怪模式：超級跳、月球重力、大力士、無敵、警察放假、無限氮氣、全民熱舞、路人大亂鬥。
 
+## 在地事件
+
+手機選單的「在地事件」可以直接過去；在城裡走動時也會隨機遇到。
+
+- 工廠失火：消防車到場後可以幫忙拉水帶滅火，也能衝進去救人。
+- 偷排廢水：槽車在水溝邊倒廢水，拍到 3 張照片就能檢舉。
+- 移工日常：下班後成群騎腳踏車、坐在路邊聊天、踢藤球，都可以加入。
+- 小混混砸車：可以喝止或動手阻止。
+- 重低音改裝車：整台車跟著音樂震動，可以請他們關小聲。
+- 山上的獼猴：會搶東西，追回來或丟香蕉引開。
+- 老虎出沒：跟獸醫借麻醉槍，幫忙把老虎安全帶走（劇情虛構）。
+- 漆彈戰：山坡上的漆彈場，可以加入藍隊跟電腦對手打。
+- 公園：小孩盪鞦韆、溜滑梯、玩鬼抓人，長輩慢跑、下棋。鞦韆你也能坐。
+- 菜市場：上午攤位最多，可以買菜、殺價。
+- 越式按摩店：可以按摩恢復體力，也會遇到收保護費的角頭。
+- 國小放學：導護老師和志工擋車護送過馬路，你也能當志工。
+
+小孩不會被攻擊或撞到，車子靠近會自動煞停。
+
 ## 破壞
 
 - 圍牆、鐵皮圍籬、柵欄、樹籬、樹、電線桿、紅綠燈、路牌、招牌、冷氣、鐵窗、雨遮、水塔、攤車、配電箱都會壞，離開再回來也還是壞的（重新整理網頁才會復原）。
@@ -106,7 +125,17 @@
 - 人物與動作：[Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)，MIT 授權，見 `ROCKETBOX-LICENSE.txt`。
 - 建材、路面、道具、家具、樹木、天空：[Poly Haven](https://polyhaven.com)，CC0。
 - three.js：MIT 授權，見 `THREE-LICENSE.txt`。
-- 車輛與販賣機：Sketchfab，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，模型經過減面、換色與調整。
+- 音樂：[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（可商用、不需標示），取自 Internet Archive，調整過音量並轉檔。垃圾車旋律是公有領域的〈給愛麗絲〉，由程式合成。
+
+| 曲目 | 作者 |
+|---|---|
+| [Coexistenz、You know why、People are spinning、Monarch of the street](https://archive.org/details/LoyaltyFreakMusicTOCHILLANDSTAYAWAKE20170923132621469) | Loyalty Freak Music |
+| [Sunglasses、Dancing Fool、Summer Pride](https://archive.org/details/LoyaltyFreakMusic-INSTRUMENTALRBBEATSTOSINGORRAPON) | Loyalty Freak Music |
+| [Roller Fever、Can't Stop My Feet !、Grab A Partner](https://archive.org/details/LoyaltyFreakMusic-ROLLERDISCODANCEDANCE) | Loyalty Freak Music |
+| [Happy Sadie、Where I'm High](https://archive.org/details/loyalty-freak-music-chill-for-real) | Loyalty Freak Music |
+| [Free To Use 1、Free To Use 11](https://archive.org/details/Monplaisir-FreeToUse) | Monplaisir |
+
+- 車輛、販賣機、老虎：Sketchfab，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，模型經過減面、換色與調整。
 
 | 模型 | 作者 |
 |---|---|
@@ -121,5 +150,6 @@
 | [Motorcycle](https://sketchfab.com/3d-models/693e83d86e1e4e5b95e4314dbdd95d40) | Silas6 |
 | [Pink Vespa](https://sketchfab.com/3d-models/21ac9b58538743da9f16edf01a83e664) | alban |
 | [Japanese Vending Machine](https://sketchfab.com/3d-models/4768555100004c75b5167d1aa02c683b) | filadog |
+| [Running Tiger](https://sketchfab.com/3d-models/fc2c7fd74dd04e39935803b884c77258) | Amil (francescolima74) |
 
 本作品為個人創作，與任何遊戲公司、政府機關或圖中店家無關。
