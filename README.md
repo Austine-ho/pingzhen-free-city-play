@@ -81,10 +81,13 @@
 建物約有 4,000 棟取自 OpenStreetMap，其餘約 108,000 棟是程式沿著真實道路生成的，不代表現實中的建物。
 地面顏色、樹木、車流、行人和劇情都是生成或虛構的。
 
+屋頂、招牌、圍牆和路邊停車的樣式，參考平鎮街頭照片歸納出的特徵：有對照照片的路依該路調整，其他路用同類道路的比例。不是逐棟照實重建。
+
 ## 資料來源與授權
 
 - `data/` 與 `assets/osm/` 內的地圖資料衍生自 [OpenStreetMap](https://www.openstreetmap.org/copyright)，© OpenStreetMap contributors，依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 授權提供。
 - 地形：[Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen／AWS Open Data）；SRTM、GMTED2010 高程資料由 U.S. Geological Survey 提供，ETOPO1 由 U.S. NOAA 提供。
+- 街道外觀參考：看過 [Mapillary](https://www.mapillary.com/) 上 28 處平鎮街頭照片（拍攝於 2018–2026 年，[CC BY-SA](https://www.mapillary.com/terms)）後，自行歸納出屋頂、招牌、圍牆、路邊停車等特徵。專案內不含任何照片。
 - 人物與動作：[Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)，MIT 授權，見 `ROCKETBOX-LICENSE.txt`。
 - 建材、路面、道具、家具、樹木、天空：[Poly Haven](https://polyhaven.com)，CC0。
 - three.js：MIT 授權，見 `THREE-LICENSE.txt`。
