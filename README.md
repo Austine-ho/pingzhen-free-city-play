@@ -73,7 +73,7 @@
 
 ## 資料來源與授權
 
-- `data/` 內的地圖資料衍生自 [OpenStreetMap](https://www.openstreetmap.org/copyright)，© OpenStreetMap contributors，依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 授權提供。
+- `data/` 與 `assets/osm/` 內的地圖資料衍生自 [OpenStreetMap](https://www.openstreetmap.org/copyright)，© OpenStreetMap contributors，依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 授權提供。
 - 地形：[Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen／AWS Open Data）；SRTM、GMTED2010 高程資料由 U.S. Geological Survey 提供，ETOPO1 由 U.S. NOAA 提供。
 - 人物與動作：[Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)，MIT 授權，見 `ROCKETBOX-LICENSE.txt`。
 - 建材、路面、道具、家具、樹木、天空：[Poly Haven](https://polyhaven.com)，CC0。
