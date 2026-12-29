@@ -118,7 +118,8 @@
 ## 哪些是真的，哪些是生成的
 
 道路、路名、地形、店家與地標、鐵路、河流和埤塘來自公開地圖資料。
-建物約有 4,000 棟取自 OpenStreetMap，其餘約 108,000 棟是程式沿著真實道路生成的，不代表現實中的建物。
+建物位置和輪廓來自 Overture Maps（OpenStreetMap 加上 East Asian buildings），共約 20,000 個真實輪廓；連棟街屋再切成一戶一戶，合計約 98,000 棟。
+樓高、外牆、店名是推估或生成的。公開資料沒收錄的房子，遊戲裡會是空地；只有同一排的小缺口、住宅區對面整排有房的缺口，以及有登錄的店家和廟宇，會補上推估的房子（約 1,100 處）。
 地面顏色、樹木、車流、行人和劇情都是生成或虛構的。
 
 屋頂、招牌、圍牆和路邊停車的樣式，參考平鎮街頭照片歸納出的特徵：有對照照片的路依該路調整，其他路用同類道路的比例。不是逐棟照實重建。
@@ -126,6 +127,7 @@
 ## 資料來源與授權
 
 - `data/` 與 `assets/osm/` 內的地圖資料衍生自 [OpenStreetMap](https://www.openstreetmap.org/copyright)，© OpenStreetMap contributors，依 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 授權提供。
+- 建物輪廓：[Overture Maps Foundation](https://overturemaps.org) buildings（2026-12-16.0 版，[ODbL](https://docs.overturemaps.org/attribution/)），內含 © OpenStreetMap contributors，以及 Qian Shi 等人的 [A first high-quality vector data of buildings in East Asian countries](https://zenodo.org/records/8174931)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。經裁切、讓出道路、分戶與補缺；`data/r2/buildings.bin` 依 ODbL 1.0 提供。
 - 地形：[Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)（Mapzen／AWS Open Data）；SRTM、GMTED2010 高程資料由 U.S. Geological Survey 提供，ETOPO1 由 U.S. NOAA 提供。
 - 街道外觀參考：看過 [Mapillary](https://www.mapillary.com/) 上 85 處平鎮與中壢交界一帶的街頭照片（拍攝於 2018–2026 年，[CC BY-SA](https://www.mapillary.com/terms)）後，自行歸納出屋頂、招牌、圍牆、大樓陽台、側牆、鐵捲門、路邊停車等特徵。專案內不含任何照片。
 - 人物與動作：[Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)，MIT 授權，見 `ROCKETBOX-LICENSE.txt`。
