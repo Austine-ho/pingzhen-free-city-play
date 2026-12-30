@@ -4,6 +4,8 @@
 
 **開始玩：<https://austine-ho.github.io/pingzhen-free-city-play/>**
 
+免費，加入靠港會員（Google 帳號登入）就能玩。介紹頁：<https://austine-ho.github.io/pingzhen-free-city-play/site/>
+
 ## 用手機玩
 
 - 手機直拿時畫面會自動轉成橫的。
