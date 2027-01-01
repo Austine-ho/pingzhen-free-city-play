@@ -7,7 +7,7 @@
 <meta name="description" content="以桃園平鎮、龍潭一帶為舞台的 3D 開放世界。開車、爬牆、擺攤，還有會記得你的街坊鄰居。加入會員免費玩，免安裝。">
 <meta property="og:title" content="平鎮自由城">
 <meta property="og:description" content="手機就能玩的台灣開放世界：六組街坊故事、十種挑戰、會記得你的鄰居。加入會員免費玩。">
-<meta property="og:image" content="https://austine-ho.github.io/pingzhen-free-city-play/site/img/og.jpg">
+<meta property="og:image" content="https://austine-ho.github.io/pingzhen-free-city-play/site/img/n-og.jpg">
 <meta property="og:url" content="https://austine-ho.github.io/pingzhen-free-city-play/site/">
 <link rel="icon" href="img/icon.png">
 <style>
@@ -24,11 +24,11 @@ nav .sp { flex: 1; }
 nav a.l { text-decoration: none; opacity: .85; font-size: 14px; }
 .btn { display: inline-flex; align-items: center; padding: 11px 20px; border-radius: 10px; font-weight: 800; text-decoration: none; border: 1px solid var(--stroke); background: rgba(7,16,25,.6); white-space: nowrap; }
 .btn.p { background: linear-gradient(180deg, #ffc65c, #e58a2c); color: #241200; border: 0; }
-.hero { padding: 56px 0 40px; background: linear-gradient(180deg, rgba(7,16,25,.45), var(--deep)), url(img/hero.webp) center 60%/cover; }
+.hero { min-height: min(78vh, 680px); display: flex; align-items: center; padding: 64px 0 72px; background: linear-gradient(90deg, rgba(7,16,25,.78), rgba(7,16,25,.12) 58%, transparent), linear-gradient(180deg, rgba(7,16,25,0) 62%, var(--deep)), url(img/n-hero.webp) center 45%/cover; }
 .hero h1 { font-size: clamp(28px, 6vw, 50px); margin: 0 0 8px; letter-spacing: 2px; color: #ffd98c; }
 .hero p.lead { font-size: clamp(16px, 2.4vw, 19px); max-width: 640px; }
-.hero .shot { margin-top: 26px; border-radius: 14px; overflow: hidden; border: 1px solid var(--stroke); }
-.hero .shot img { display: block; width: 100%; }
+.hero .wrap { width: 100%; }
+.hero p.lead { text-shadow: 0 1px 10px rgba(0,0,0,.6); }
 .cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
 .nums { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 34px 0; }
 .nums div { background: var(--card); border: 1px solid var(--stroke); border-radius: 12px; padding: 16px; text-align: center; }
@@ -36,16 +36,29 @@ nav a.l { text-decoration: none; opacity: .85; font-size: 14px; }
 h2 { font-size: 25px; margin: 48px 0 16px; }
 .feat { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .feat article { background: var(--card); border: 1px solid var(--stroke); border-radius: 14px; overflow: hidden; }
-.feat article img { width: 100%; display: block; aspect-ratio: 1280/591; object-fit: cover; }
+.feat article img { width: 100%; height: auto; display: block; aspect-ratio: 16/9; object-fit: cover; }
 .feat article div { padding: 14px 18px 18px; }
 .feat h3 { margin: 0 0 6px; font-size: 18px; }
 .feat p { margin: 0; opacity: .88; font-size: 15px; }
-.gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.gal img { width: 100%; border-radius: 10px; border: 1px solid var(--stroke); display: block; }
+.ph { display: block; width: 100%; padding: 0; margin: 0; border: 0; background: none; cursor: zoom-in; font: inherit; color: inherit; }
+.ph:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.gal { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.gal .ph { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--stroke); }
+.gal .ph.w { grid-column: span 2; grid-row: span 2; }
+.gal img { width: 100%; height: auto; min-height: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; transition: transform .35s; }
+.gal .ph:hover img { transform: scale(1.035); }
+.gal span { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 9px; text-align: left; font-size: 14px; font-weight: 700; background: linear-gradient(transparent, rgba(4,9,14,.82)); }
+dialog { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(3,7,11,.95); color: #eef3f6; }
+dialog[open] { display: grid; grid-template-rows: 1fr auto; justify-items: center; align-items: center; }
+dialog img { max-width: 100vw; max-height: calc(100vh - 62px); max-height: calc(100dvh - 62px); object-fit: contain; display: block; }
+dialog p { margin: 0; height: 62px; display: flex; align-items: center; gap: 14px; padding: 0 16px; font-weight: 700; }
+dialog button { min-width: 44px; height: 44px; border-radius: 10px; border: 1px solid var(--stroke); background: rgba(255,255,255,.1); color: inherit; font: inherit; font-size: 18px; cursor: pointer; }
+dialog .x { position: absolute; top: calc(12px + env(safe-area-inset-top)); right: calc(12px + var(--safe-r)); background: rgba(7,16,25,.75); }
+@media (prefers-reduced-motion: reduce) { .gal img { transition: none; } }
 details { background: var(--card); border: 1px solid var(--stroke); border-radius: 12px; padding: 12px 16px; margin-bottom: 10px; }
 summary { font-weight: 700; cursor: pointer; }
 footer { margin-top: 60px; padding: 28px 0 40px; border-top: 1px solid var(--stroke); font-size: 14px; opacity: .85; }
-@media (max-width: 720px) { .nums { grid-template-columns: repeat(2, 1fr); } .feat { grid-template-columns: 1fr; } .gal { grid-template-columns: 1fr 1fr; } nav a.l { display: none; } }
+@media (max-width: 720px) { .nums { grid-template-columns: repeat(2, 1fr); } .feat { grid-template-columns: 1fr; } .gal { grid-template-columns: 1fr 1fr; } .hero { min-height: 68vh; align-items: flex-end; padding-bottom: 36px; background: linear-gradient(180deg, transparent 20%, rgba(7,16,25,.72) 62%, var(--deep)), url(img/n-hero.webp) 46% 40%/cover; } nav a.l { display: none; } }
 </style>
 </head>
 <body>
@@ -54,17 +67,30 @@ footer { margin-top: 60px; padding: 28px 0 40px; border-top: 1px solid var(--str
   <h1>平鎮自由城</h1>
   <p class="lead">在熟悉的街上，做點平常不會做的事。以桃園平鎮、龍潭一帶方圓五公里為舞台的 3D 開放世界，手機打開就能玩。</p>
   <div class="cta"><a class="btn p" href="../">加入會員免費玩</a><a class="btn" href="https://www.dockin.store/apps/pingzhen-city">在靠港查看</a></div>
-  <div class="shot"><img src="img/s2-story.webp" alt="建宏在路邊開了蔥油餅攤"></div>
 </div></header>
 <main class="wrap">
   <section class="nums"><div><b>5</b>公里方圓</div><div><b>18</b>種故事結局</div><div><b>20</b>個特色地點</div><div><b>0</b>內購與廣告</div></section>
   <h2 id="feat">怎麼玩</h2>
-  <section class="feat"><article><img src="img/s2-story.webp" alt="街坊故事" loading="lazy"><div><h3>街坊故事</h3><p>每天假裝上班的建宏、五十年沒寄出的一封信。六組鄰居、每組四話，你說的話會決定結局，一共十八種。</p></div></article><article><img src="img/s1-lake.webp" alt="各區挑戰" loading="lazy"><div><h3>各區挑戰</h3><p>龍潭大池划天鵝船、夜市擺攤、開怪手拆危樓、山道甩尾、跨年放煙火。十種玩法都有銅銀金牌。</p></div></article><article><img src="img/s4-drive.webp" alt="整座城市隨你走" loading="lazy"><div><h3>整座城市隨你走</h3><p>走路、騎機車、開直升機，還能開上高速公路飆車。房子能進去，牆爬得上去，也有自己的家、車庫和寵物。</p></div></article><article><img src="img/s3-demo.webp" alt="撞得壞、敲得掉" loading="lazy"><div><h3>撞得壞、敲得掉</h3><p>圍牆、招牌、電線桿、車子都會壞。太誇張會有人報警，也會被鄰居記住。</p></div></article><article><img src="img/s7-film.webp" alt="港片老街攝影棚" loading="lazy"><div><h3>二十個特色地點</h3><p>在港片攝影棚演一天主角、去牛仔競技場撐過十八秒、從百貨屋頂滑索追小偷。每個地方都有自己的玩法、人物和藏起來的彩蛋。</p></div></article><article><img src="img/s9-wreck.webp" alt="湖底沉船" loading="lazy"><div><h3>地底和湖底也能去</h3><p>跟著水怪找沉船、把埤塘抽乾看塘底、從人孔下去追查偷排廢水的人。找到的東西能放進家裡的紀念櫃。</p></div></article></section>
+  <section class="feat"><article><button class="ph" data-f="img/n-talk.webp" data-t="在古厝門口跟阿土伯聊天"><img src="img/n-talk_s.webp" srcset="img/n-talk_s.webp 800w, img/n-talk.webp 1600w" sizes="(max-width: 720px) 94vw, 530px" width="1600" height="900" alt="在古厝門口跟阿土伯聊天" loading="lazy"></button><div><h3>街坊故事</h3><p>每天假裝上班的建宏、五十年沒寄出的一封信。六組鄰居、每組四話，你說的話會決定結局，一共十八種。</p></div></article><article><button class="ph" data-f="img/n-swan.webp" data-t="龍潭大池天鵝船大賽"><img src="img/n-swan_s.webp" srcset="img/n-swan_s.webp 800w, img/n-swan.webp 1600w" sizes="(max-width: 720px) 94vw, 530px" width="1600" height="900" alt="龍潭大池天鵝船大賽" loading="lazy"></button><div><h3>各區挑戰</h3><p>龍潭大池划天鵝船、夜市擺攤、開怪手拆危樓、山道甩尾、跨年放煙火。十種玩法都有銅銀金牌。</p></div></article><article><button class="ph" data-f="img/n-glide.webp" data-t="搭飛行傘俯瞰城市"><img src="img/n-glide_s.webp" srcset="img/n-glide_s.webp 800w, img/n-glide.webp 1600w" sizes="(max-width: 720px) 94vw, 530px" width="1600" height="900" alt="搭飛行傘俯瞰城市" loading="lazy"></button><div><h3>整座城市隨你走</h3><p>走路、騎機車、開直升機、飛飛行傘，還能開上高速公路飆車。房子能進去，牆爬得上去，也有自己的家、車庫和寵物。</p></div></article><article><button class="ph" data-f="img/n-demo.webp" data-t="開怪手拆危樓"><img src="img/n-demo_s.webp" srcset="img/n-demo_s.webp 800w, img/n-demo.webp 1600w" sizes="(max-width: 720px) 94vw, 530px" width="1600" height="900" alt="開怪手拆危樓" loading="lazy"></button><div><h3>撞得壞、敲得掉</h3><p>圍牆、招牌、電線桿、車子都會壞。太誇張會有人報警，也會被鄰居記住。</p></div></article><article><button class="ph" data-f="img/n-film.webp" data-t="港片老街攝影棚的霓虹街道"><img src="img/n-film_s.webp" srcset="img/n-film_s.webp 800w, img/n-film.webp 1600w" sizes="(max-width: 720px) 94vw, 530px" width="1600" height="900" alt="港片老街攝影棚的霓虹街道" loading="lazy"></button><div><h3>二十個特色地點</h3><p>在港片攝影棚演一天主角、去牛仔競技場撐過十八秒、從百貨屋頂滑索追小偷。每個地方都有自己的玩法、人物和藏起來的彩蛋。</p></div></article><article><button class="ph" data-f="img/n-wreck.webp" data-t="龍潭大池湖底的沉船"><img src="img/n-wreck_s.webp" srcset="img/n-wreck_s.webp 800w, img/n-wreck.webp 1600w" sizes="(max-width: 720px) 94vw, 530px" width="1600" height="900" alt="龍潭大池湖底的沉船" loading="lazy"></button><div><h3>地底和湖底也能去</h3><p>跟著水怪找沉船、把埤塘抽乾看塘底、從人孔下去追查偷排廢水的人。找到的東西能放進家裡的紀念櫃。</p></div></article></section>
   <h2 id="gal">實機截圖</h2>
-  <section class="gal"><img src="img/s8-rodeo.webp" alt="騎牛挑戰" loading="lazy"><img src="img/s10-roof.webp" alt="屋頂滑索追逐" loading="lazy"><img src="img/s5-stall.webp" alt="夜市擺攤" loading="lazy"><img src="img/s6-fireworks.webp" alt="跨年煙火" loading="lazy"><img src="img/s1-lake.webp" alt="天鵝船大賽" loading="lazy"><img src="img/s4-drive.webp" alt="山道開車" loading="lazy"><img src="img/s3-demo.webp" alt="開怪手拆危樓" loading="lazy"><img src="img/s2-story.webp" alt="街坊故事" loading="lazy"></section>
+  <section class="gal"><button class="ph w" data-f="img/n-market.webp" data-t="工業區夜市"><img src="img/n-market_s.webp" srcset="img/n-market_s.webp 800w, img/n-market.webp 1600w" sizes="(max-width: 720px) 94vw, 700px" width="1600" height="900" alt="工業區夜市" loading="lazy"><span>工業區夜市</span></button><button class="ph" data-f="img/n-rodeo.webp" data-t="牛仔競技場騎牛"><img src="img/n-rodeo_s.webp" srcset="img/n-rodeo_s.webp 800w, img/n-rodeo.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="牛仔競技場騎牛" loading="lazy"><span>牛仔競技場騎牛</span></button><button class="ph" data-f="img/n-fireworks.webp" data-t="龍潭大池跨年煙火"><img src="img/n-fireworks_s.webp" srcset="img/n-fireworks_s.webp 800w, img/n-fireworks.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="龍潭大池跨年煙火" loading="lazy"><span>龍潭大池跨年煙火</span></button><button class="ph" data-f="img/n-roof.webp" data-t="屋頂滑索追逐"><img src="img/n-roof_s.webp" srcset="img/n-roof_s.webp 800w, img/n-roof.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="屋頂滑索追逐" loading="lazy"><span>屋頂滑索追逐</span></button><button class="ph" data-f="img/n-bear.webp" data-t="台灣黑熊洞穴"><img src="img/n-bear_s.webp" srcset="img/n-bear_s.webp 800w, img/n-bear.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="台灣黑熊洞穴" loading="lazy"><span>台灣黑熊洞穴</span></button><button class="ph" data-f="img/n-vault.webp" data-t="銀行金庫"><img src="img/n-vault_s.webp" srcset="img/n-vault_s.webp 800w, img/n-vault.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="銀行金庫" loading="lazy"><span>銀行金庫</span></button><button class="ph" data-f="img/n-mine.webp" data-t="水晶礦坑坐礦車"><img src="img/n-mine_s.webp" srcset="img/n-mine_s.webp 800w, img/n-mine.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="水晶礦坑坐礦車" loading="lazy"><span>水晶礦坑坐礦車</span></button><button class="ph" data-f="img/n-ghost.webp" data-t="夜裡的老古厝"><img src="img/n-ghost_s.webp" srcset="img/n-ghost_s.webp 800w, img/n-ghost.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="夜裡的老古厝" loading="lazy"><span>夜裡的老古厝</span></button><button class="ph" data-f="img/n-drive.webp" data-t="老街開車"><img src="img/n-drive_s.webp" srcset="img/n-drive_s.webp 800w, img/n-drive.webp 1600w" sizes="(max-width: 720px) 94vw, 350px" width="1600" height="900" alt="老街開車" loading="lazy"><span>老街開車</span></button></section>
   <h2 id="faq">常見問題</h2>
   <details><summary>要付費嗎？</summary><p>免費。加入靠港會員就能玩全部內容，沒有內購，也沒有廣告。</p></details><details><summary>為什麼要登入？</summary><p>用 Google 帳號加入靠港會員，不用另外設密碼。登入一次之後，同一台裝置不用每次重登。同一個帳號最多兩台裝置同時登入。</p></details><details><summary>需要安裝嗎？</summary><p>不用，手機或電腦的瀏覽器打開就能玩。iPhone 想要全螢幕，請用 Safari 的「分享」→「加入主畫面」。第一次開啟要下載城市資料，建議用 Wi-Fi。</p></details><details><summary>適合小朋友嗎？</summary><p>遊戲裡可以打架、開槍、撞車、破壞東西，建議 15 歲以上再玩。畫面沒有血腥。</p></details><details><summary>是真的平鎮嗎？</summary><p>道路、地形和建築位置依開放地圖資料製作，房屋外觀和店面是重新設計的，跟實際街景會有出入。人物和故事都是虛構的。</p></details><details><summary>進度存在哪裡？</summary><p>存在你這台裝置的瀏覽器，清除瀏覽資料就會不見。要換手機，先在手機選單「存檔」複製存檔碼，到新手機貼上。</p></details><details><summary>隱私</summary><p>遊戲只在你的裝置存進度。登入由靠港處理，遊戲會收到你的會員電子郵件，用來顯示目前登入的帳號。</p></details><details><summary>素材來源</summary><p>地圖 © OpenStreetMap contributors、Overture Maps Foundation；地形 Mapzen／AWS。人物 Microsoft Rocketbox（MIT）。模型、材質與音樂的完整授權列在遊戲的手機選單「素材授權」。</p></details>
 </main>
 <footer><div class="wrap">平鎮自由城　測試版　<a href="../">開始玩</a>　<a href="https://www.dockin.store/apps/pingzhen-city">靠港頁面</a></div></footer>
+<dialog id="lb" aria-label="放大截圖"><img alt=""><p><button class="pv" aria-label="上一張">‹</button><span></span><button class="nx" aria-label="下一張">›</button></p><button class="x" aria-label="關閉">✕</button></dialog>
+<script>
+(() => {
+  const d = document.getElementById('lb'), im = d.querySelector('img'), tx = d.querySelector('span'), L = [...document.querySelectorAll('.ph')];
+  let i = 0, x0 = null;
+  const show = (n) => { i = (n + L.length) % L.length; im.src = L[i].dataset.f; im.alt = tx.textContent = L[i].dataset.t; };
+  L.forEach((b, n) => b.addEventListener('click', () => { show(n); d.showModal(); }));
+  d.querySelector('.pv').onclick = () => show(i - 1); d.querySelector('.nx').onclick = () => show(i + 1); d.querySelector('.x').onclick = () => d.close();
+  d.addEventListener('click', (e) => { if (e.target === d || e.target === im) d.close(); });
+  d.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(i - 1); if (e.key === 'ArrowRight') show(i + 1); });
+  d.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  d.addEventListener('touchend', (e) => { const k = e.changedTouches[0].clientX - x0; if (Math.abs(k) > 50) { e.preventDefault(); show(i + (k < 0 ? 1 : -1)); } });
+})();
+</script>
 </body>
 </html>
